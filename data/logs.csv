@@ -1,0 +1,501 @@
+message,label
+User 48 logged in from 10.0.0.72,INFO
+Response time elevated: 2248ms on /classify,WARN
+Scheduled job completed successfully,INFO
+User 15 logged in from 10.0.0.131,INFO
+Scheduled job completed successfully,INFO
+Multiple failed SSH login attempts from 192.168.1.152,SECURITY
+User 45 logged in from 10.0.0.110,INFO
+Database timeout after 1393ms on query,ERROR
+User 25 logged in from 10.0.0.26,INFO
+Failed to write artifact to disk,ERROR
+Privilege escalation attempt blocked,SECURITY
+Scheduled job completed successfully,INFO
+Disk usage at 82% on /var/log,WARN
+Database timeout after 428ms on query,ERROR
+Invalid API token presented for /classify,SECURITY
+Retrying connection to cache node 55,WARN
+Scheduled job completed successfully,INFO
+Response time elevated: 1120ms on /classify,WARN
+Disk usage at 82% on /var/log,WARN
+Response time elevated: 1111ms on /classify,WARN
+User 37 logged in from 10.0.0.226,INFO
+Disk usage at 82% on /var/log,WARN
+Retrying connection to cache node 65,WARN
+Failed to write artifact to disk,ERROR
+Invalid API token presented for /classify,SECURITY
+Multiple failed SSH login attempts from 192.168.1.14,SECURITY
+Disk usage at 82% on /var/log,WARN
+Health check passed in 1932ms,INFO
+Failed to write artifact to disk,ERROR
+Failed to write artifact to disk,ERROR
+Multiple failed SSH login attempts from 192.168.1.2,SECURITY
+Disk usage at 82% on /var/log,WARN
+Response time elevated: 676ms on /classify,WARN
+Scheduled job completed successfully,INFO
+Health check passed in 252ms,INFO
+Disk usage at 82% on /var/log,WARN
+Scheduled job completed successfully,INFO
+Privilege escalation attempt blocked,SECURITY
+Multiple failed SSH login attempts from 192.168.1.195,SECURITY
+Unhandled exception in worker thread,ERROR
+Privilege escalation attempt blocked,SECURITY
+Response time elevated: 2424ms on /classify,WARN
+Disk usage at 82% on /var/log,WARN
+User 5 logged in from 10.0.0.233,INFO
+Database timeout after 1155ms on query,ERROR
+Multiple failed SSH login attempts from 192.168.1.35,SECURITY
+Multiple failed SSH login attempts from 192.168.1.208,SECURITY
+Response time elevated: 1780ms on /classify,WARN
+Unhandled exception in worker thread,ERROR
+User 26 logged in from 10.0.0.188,INFO
+User 13 logged in from 10.0.0.50,INFO
+Multiple failed SSH login attempts from 192.168.1.48,SECURITY
+Multiple failed SSH login attempts from 192.168.1.115,SECURITY
+User 42 logged in from 10.0.0.140,INFO
+User 11 logged in from 10.0.0.106,INFO
+Multiple failed SSH login attempts from 192.168.1.233,SECURITY
+Retrying connection to cache node 101,WARN
+Invalid API token presented for /classify,SECURITY
+Multiple failed SSH login attempts from 192.168.1.77,SECURITY
+Scheduled job completed successfully,INFO
+Database timeout after 1967ms on query,ERROR
+Response time elevated: 776ms on /classify,WARN
+Scheduled job completed successfully,INFO
+Multiple failed SSH login attempts from 192.168.1.65,SECURITY
+Scheduled job completed successfully,INFO
+Unhandled exception in worker thread,ERROR
+Retrying connection to cache node 35,WARN
+Invalid API token presented for /classify,SECURITY
+Health check passed in 424ms,INFO
+Scheduled job completed successfully,INFO
+Retrying connection to cache node 227,WARN
+Unhandled exception in worker thread,ERROR
+Failed to write artifact to disk,ERROR
+Failed to write artifact to disk,ERROR
+Database timeout after 2281ms on query,ERROR
+Retrying connection to cache node 156,WARN
+Database timeout after 1096ms on query,ERROR
+Invalid API token presented for /classify,SECURITY
+Database timeout after 550ms on query,ERROR
+Database timeout after 2274ms on query,ERROR
+Privilege escalation attempt blocked,SECURITY
+Disk usage at 82% on /var/log,WARN
+Retrying connection to cache node 12,WARN
+Database timeout after 1037ms on query,ERROR
+Health check passed in 1679ms,INFO
+Response time elevated: 740ms on /classify,WARN
+Multiple failed SSH login attempts from 192.168.1.190,SECURITY
+Privilege escalation attempt blocked,SECURITY
+Database timeout after 1581ms on query,ERROR
+Health check passed in 1900ms,INFO
+Unhandled exception in worker thread,ERROR
+Retrying connection to cache node 73,WARN
+Unhandled exception in worker thread,ERROR
+Database timeout after 1084ms on query,ERROR
+Disk usage at 82% on /var/log,WARN
+Invalid API token presented for /classify,SECURITY
+Privilege escalation attempt blocked,SECURITY
+Retrying connection to cache node 183,WARN
+Scheduled job completed successfully,INFO
+Unhandled exception in worker thread,ERROR
+Failed to write artifact to disk,ERROR
+Failed to write artifact to disk,ERROR
+Failed to write artifact to disk,ERROR
+Privilege escalation attempt blocked,SECURITY
+Unhandled exception in worker thread,ERROR
+Unhandled exception in worker thread,ERROR
+Unhandled exception in worker thread,ERROR
+Privilege escalation attempt blocked,SECURITY
+Failed to write artifact to disk,ERROR
+User 44 logged in from 10.0.0.81,INFO
+Response time elevated: 1017ms on /classify,WARN
+Privilege escalation attempt blocked,SECURITY
+Privilege escalation attempt blocked,SECURITY
+Invalid API token presented for /classify,SECURITY
+Health check passed in 2136ms,INFO
+Multiple failed SSH login attempts from 192.168.1.65,SECURITY
+Multiple failed SSH login attempts from 192.168.1.172,SECURITY
+Unhandled exception in worker thread,ERROR
+Privilege escalation attempt blocked,SECURITY
+Invalid API token presented for /classify,SECURITY
+Failed to write artifact to disk,ERROR
+Unhandled exception in worker thread,ERROR
+Retrying connection to cache node 83,WARN
+User 10 logged in from 10.0.0.61,INFO
+Disk usage at 82% on /var/log,WARN
+Invalid API token presented for /classify,SECURITY
+User 27 logged in from 10.0.0.101,INFO
+Scheduled job completed successfully,INFO
+Unhandled exception in worker thread,ERROR
+Retrying connection to cache node 71,WARN
+Multiple failed SSH login attempts from 192.168.1.88,SECURITY
+Retrying connection to cache node 161,WARN
+Health check passed in 126ms,INFO
+Scheduled job completed successfully,INFO
+Response time elevated: 1355ms on /classify,WARN
+Retrying connection to cache node 88,WARN
+Unhandled exception in worker thread,ERROR
+Multiple failed SSH login attempts from 192.168.1.140,SECURITY
+Database timeout after 179ms on query,ERROR
+User 13 logged in from 10.0.0.216,INFO
+Response time elevated: 483ms on /classify,WARN
+Retrying connection to cache node 67,WARN
+Disk usage at 82% on /var/log,WARN
+Retrying connection to cache node 150,WARN
+Failed to write artifact to disk,ERROR
+Privilege escalation attempt blocked,SECURITY
+Response time elevated: 1250ms on /classify,WARN
+Scheduled job completed successfully,INFO
+Privilege escalation attempt blocked,SECURITY
+Database timeout after 2022ms on query,ERROR
+Health check passed in 1898ms,INFO
+Retrying connection to cache node 189,WARN
+Failed to write artifact to disk,ERROR
+Invalid API token presented for /classify,SECURITY
+Database timeout after 1861ms on query,ERROR
+Retrying connection to cache node 158,WARN
+Database timeout after 1346ms on query,ERROR
+Retrying connection to cache node 92,WARN
+Unhandled exception in worker thread,ERROR
+Scheduled job completed successfully,INFO
+Invalid API token presented for /classify,SECURITY
+Privilege escalation attempt blocked,SECURITY
+User 19 logged in from 10.0.0.58,INFO
+Retrying connection to cache node 150,WARN
+Privilege escalation attempt blocked,SECURITY
+Unhandled exception in worker thread,ERROR
+Unhandled exception in worker thread,ERROR
+Database timeout after 773ms on query,ERROR
+Response time elevated: 1147ms on /classify,WARN
+Database timeout after 946ms on query,ERROR
+Database timeout after 2202ms on query,ERROR
+Retrying connection to cache node 15,WARN
+Failed to write artifact to disk,ERROR
+User 37 logged in from 10.0.0.74,INFO
+Invalid API token presented for /classify,SECURITY
+Unhandled exception in worker thread,ERROR
+Invalid API token presented for /classify,SECURITY
+Response time elevated: 1259ms on /classify,WARN
+User 8 logged in from 10.0.0.144,INFO
+Disk usage at 82% on /var/log,WARN
+Failed to write artifact to disk,ERROR
+Scheduled job completed successfully,INFO
+Retrying connection to cache node 22,WARN
+Response time elevated: 656ms on /classify,WARN
+Health check passed in 2447ms,INFO
+Invalid API token presented for /classify,SECURITY
+Failed to write artifact to disk,ERROR
+Failed to write artifact to disk,ERROR
+Multiple failed SSH login attempts from 192.168.1.59,SECURITY
+Database timeout after 694ms on query,ERROR
+Failed to write artifact to disk,ERROR
+Unhandled exception in worker thread,ERROR
+Invalid API token presented for /classify,SECURITY
+Multiple failed SSH login attempts from 192.168.1.12,SECURITY
+Failed to write artifact to disk,ERROR
+Disk usage at 82% on /var/log,WARN
+Failed to write artifact to disk,ERROR
+Privilege escalation attempt blocked,SECURITY
+Disk usage at 82% on /var/log,WARN
+Health check passed in 1380ms,INFO
+Failed to write artifact to disk,ERROR
+Unhandled exception in worker thread,ERROR
+Privilege escalation attempt blocked,SECURITY
+Unhandled exception in worker thread,ERROR
+Scheduled job completed successfully,INFO
+User 34 logged in from 10.0.0.94,INFO
+Multiple failed SSH login attempts from 192.168.1.70,SECURITY
+Retrying connection to cache node 227,WARN
+User 41 logged in from 10.0.0.157,INFO
+Retrying connection to cache node 5,WARN
+Multiple failed SSH login attempts from 192.168.1.217,SECURITY
+Multiple failed SSH login attempts from 192.168.1.215,SECURITY
+Privilege escalation attempt blocked,SECURITY
+Invalid API token presented for /classify,SECURITY
+Retrying connection to cache node 237,WARN
+Response time elevated: 1714ms on /classify,WARN
+Failed to write artifact to disk,ERROR
+Failed to write artifact to disk,ERROR
+Multiple failed SSH login attempts from 192.168.1.139,SECURITY
+Unhandled exception in worker thread,ERROR
+Invalid API token presented for /classify,SECURITY
+Disk usage at 82% on /var/log,WARN
+Health check passed in 1576ms,INFO
+Privilege escalation attempt blocked,SECURITY
+User 33 logged in from 10.0.0.249,INFO
+Database timeout after 2169ms on query,ERROR
+Multiple failed SSH login attempts from 192.168.1.38,SECURITY
+Response time elevated: 1100ms on /classify,WARN
+Failed to write artifact to disk,ERROR
+Failed to write artifact to disk,ERROR
+Privilege escalation attempt blocked,SECURITY
+Disk usage at 82% on /var/log,WARN
+Disk usage at 82% on /var/log,WARN
+Health check passed in 1241ms,INFO
+User 21 logged in from 10.0.0.205,INFO
+Unhandled exception in worker thread,ERROR
+Disk usage at 82% on /var/log,WARN
+Response time elevated: 1581ms on /classify,WARN
+Retrying connection to cache node 38,WARN
+Privilege escalation attempt blocked,SECURITY
+Health check passed in 2253ms,INFO
+Response time elevated: 1430ms on /classify,WARN
+Failed to write artifact to disk,ERROR
+Invalid API token presented for /classify,SECURITY
+User 25 logged in from 10.0.0.148,INFO
+Failed to write artifact to disk,ERROR
+Database timeout after 215ms on query,ERROR
+Invalid API token presented for /classify,SECURITY
+Database timeout after 1041ms on query,ERROR
+Disk usage at 82% on /var/log,WARN
+Unhandled exception in worker thread,ERROR
+Response time elevated: 1716ms on /classify,WARN
+Response time elevated: 2224ms on /classify,WARN
+Failed to write artifact to disk,ERROR
+Retrying connection to cache node 249,WARN
+Database timeout after 323ms on query,ERROR
+Response time elevated: 1642ms on /classify,WARN
+Database timeout after 1098ms on query,ERROR
+Health check passed in 1088ms,INFO
+Privilege escalation attempt blocked,SECURITY
+Multiple failed SSH login attempts from 192.168.1.228,SECURITY
+Failed to write artifact to disk,ERROR
+Privilege escalation attempt blocked,SECURITY
+User 3 logged in from 10.0.0.244,INFO
+Unhandled exception in worker thread,ERROR
+Retrying connection to cache node 96,WARN
+Privilege escalation attempt blocked,SECURITY
+Privilege escalation attempt blocked,SECURITY
+Invalid API token presented for /classify,SECURITY
+Retrying connection to cache node 245,WARN
+Database timeout after 2245ms on query,ERROR
+Database timeout after 792ms on query,ERROR
+Health check passed in 883ms,INFO
+User 22 logged in from 10.0.0.64,INFO
+Response time elevated: 863ms on /classify,WARN
+Response time elevated: 619ms on /classify,WARN
+Health check passed in 2227ms,INFO
+Database timeout after 120ms on query,ERROR
+Response time elevated: 989ms on /classify,WARN
+Database timeout after 229ms on query,ERROR
+Disk usage at 82% on /var/log,WARN
+Health check passed in 1497ms,INFO
+Health check passed in 192ms,INFO
+Unhandled exception in worker thread,ERROR
+Health check passed in 457ms,INFO
+Privilege escalation attempt blocked,SECURITY
+Failed to write artifact to disk,ERROR
+Failed to write artifact to disk,ERROR
+Unhandled exception in worker thread,ERROR
+Privilege escalation attempt blocked,SECURITY
+Scheduled job completed successfully,INFO
+Retrying connection to cache node 229,WARN
+Invalid API token presented for /classify,SECURITY
+Health check passed in 1059ms,INFO
+Database timeout after 1957ms on query,ERROR
+User 6 logged in from 10.0.0.25,INFO
+Scheduled job completed successfully,INFO
+Scheduled job completed successfully,INFO
+Health check passed in 1747ms,INFO
+Health check passed in 1455ms,INFO
+Scheduled job completed successfully,INFO
+Multiple failed SSH login attempts from 192.168.1.91,SECURITY
+Database timeout after 2366ms on query,ERROR
+Retrying connection to cache node 198,WARN
+Scheduled job completed successfully,INFO
+User 18 logged in from 10.0.0.181,INFO
+Unhandled exception in worker thread,ERROR
+Multiple failed SSH login attempts from 192.168.1.191,SECURITY
+Scheduled job completed successfully,INFO
+Invalid API token presented for /classify,SECURITY
+Failed to write artifact to disk,ERROR
+User 10 logged in from 10.0.0.42,INFO
+Health check passed in 1751ms,INFO
+Privilege escalation attempt blocked,SECURITY
+Disk usage at 82% on /var/log,WARN
+Health check passed in 2444ms,INFO
+Privilege escalation attempt blocked,SECURITY
+Retrying connection to cache node 16,WARN
+Retrying connection to cache node 198,WARN
+Unhandled exception in worker thread,ERROR
+Privilege escalation attempt blocked,SECURITY
+Privilege escalation attempt blocked,SECURITY
+Database timeout after 188ms on query,ERROR
+Multiple failed SSH login attempts from 192.168.1.237,SECURITY
+Failed to write artifact to disk,ERROR
+Invalid API token presented for /classify,SECURITY
+Database timeout after 1497ms on query,ERROR
+Health check passed in 1799ms,INFO
+Privilege escalation attempt blocked,SECURITY
+Database timeout after 703ms on query,ERROR
+Scheduled job completed successfully,INFO
+Retrying connection to cache node 188,WARN
+Response time elevated: 823ms on /classify,WARN
+Disk usage at 82% on /var/log,WARN
+Disk usage at 82% on /var/log,WARN
+Privilege escalation attempt blocked,SECURITY
+Database timeout after 1935ms on query,ERROR
+Privilege escalation attempt blocked,SECURITY
+Health check passed in 1286ms,INFO
+Invalid API token presented for /classify,SECURITY
+Database timeout after 384ms on query,ERROR
+Invalid API token presented for /classify,SECURITY
+Privilege escalation attempt blocked,SECURITY
+Privilege escalation attempt blocked,SECURITY
+Multiple failed SSH login attempts from 192.168.1.184,SECURITY
+Response time elevated: 1808ms on /classify,WARN
+Privilege escalation attempt blocked,SECURITY
+Unhandled exception in worker thread,ERROR
+Failed to write artifact to disk,ERROR
+Health check passed in 1598ms,INFO
+Unhandled exception in worker thread,ERROR
+Retrying connection to cache node 151,WARN
+Unhandled exception in worker thread,ERROR
+Disk usage at 82% on /var/log,WARN
+Failed to write artifact to disk,ERROR
+Disk usage at 82% on /var/log,WARN
+Scheduled job completed successfully,INFO
+Database timeout after 753ms on query,ERROR
+Retrying connection to cache node 126,WARN
+Response time elevated: 1226ms on /classify,WARN
+Scheduled job completed successfully,INFO
+Scheduled job completed successfully,INFO
+Multiple failed SSH login attempts from 192.168.1.48,SECURITY
+Multiple failed SSH login attempts from 192.168.1.95,SECURITY
+Privilege escalation attempt blocked,SECURITY
+Disk usage at 82% on /var/log,WARN
+Retrying connection to cache node 244,WARN
+Invalid API token presented for /classify,SECURITY
+Multiple failed SSH login attempts from 192.168.1.207,SECURITY
+Retrying connection to cache node 166,WARN
+Failed to write artifact to disk,ERROR
+Health check passed in 671ms,INFO
+Unhandled exception in worker thread,ERROR
+User 29 logged in from 10.0.0.228,INFO
+Health check passed in 2071ms,INFO
+Database timeout after 1550ms on query,ERROR
+Response time elevated: 420ms on /classify,WARN
+Database timeout after 1190ms on query,ERROR
+Privilege escalation attempt blocked,SECURITY
+Privilege escalation attempt blocked,SECURITY
+Health check passed in 627ms,INFO
+Multiple failed SSH login attempts from 192.168.1.75,SECURITY
+Database timeout after 1734ms on query,ERROR
+Multiple failed SSH login attempts from 192.168.1.216,SECURITY
+Scheduled job completed successfully,INFO
+Retrying connection to cache node 2,WARN
+Disk usage at 82% on /var/log,WARN
+Database timeout after 2093ms on query,ERROR
+Health check passed in 1599ms,INFO
+Unhandled exception in worker thread,ERROR
+Health check passed in 439ms,INFO
+Database timeout after 2251ms on query,ERROR
+Failed to write artifact to disk,ERROR
+Privilege escalation attempt blocked,SECURITY
+Scheduled job completed successfully,INFO
+Health check passed in 832ms,INFO
+Health check passed in 1646ms,INFO
+Invalid API token presented for /classify,SECURITY
+Unhandled exception in worker thread,ERROR
+Database timeout after 1653ms on query,ERROR
+Invalid API token presented for /classify,SECURITY
+Invalid API token presented for /classify,SECURITY
+Multiple failed SSH login attempts from 192.168.1.156,SECURITY
+Unhandled exception in worker thread,ERROR
+Unhandled exception in worker thread,ERROR
+Disk usage at 82% on /var/log,WARN
+Scheduled job completed successfully,INFO
+Failed to write artifact to disk,ERROR
+Failed to write artifact to disk,ERROR
+User 39 logged in from 10.0.0.175,INFO
+User 5 logged in from 10.0.0.62,INFO
+Unhandled exception in worker thread,ERROR
+Disk usage at 82% on /var/log,WARN
+Unhandled exception in worker thread,ERROR
+Disk usage at 82% on /var/log,WARN
+Database timeout after 777ms on query,ERROR
+Privilege escalation attempt blocked,SECURITY
+Health check passed in 1842ms,INFO
+Disk usage at 82% on /var/log,WARN
+Response time elevated: 318ms on /classify,WARN
+Multiple failed SSH login attempts from 192.168.1.115,SECURITY
+Failed to write artifact to disk,ERROR
+Unhandled exception in worker thread,ERROR
+Failed to write artifact to disk,ERROR
+Response time elevated: 1493ms on /classify,WARN
+Unhandled exception in worker thread,ERROR
+Health check passed in 1975ms,INFO
+Invalid API token presented for /classify,SECURITY
+Failed to write artifact to disk,ERROR
+Database timeout after 2422ms on query,ERROR
+Response time elevated: 241ms on /classify,WARN
+Scheduled job completed successfully,INFO
+Retrying connection to cache node 59,WARN
+Database timeout after 2271ms on query,ERROR
+Database timeout after 2200ms on query,ERROR
+Scheduled job completed successfully,INFO
+Response time elevated: 2493ms on /classify,WARN
+Failed to write artifact to disk,ERROR
+User 42 logged in from 10.0.0.199,INFO
+Failed to write artifact to disk,ERROR
+Privilege escalation attempt blocked,SECURITY
+Failed to write artifact to disk,ERROR
+Invalid API token presented for /classify,SECURITY
+Retrying connection to cache node 125,WARN
+Retrying connection to cache node 38,WARN
+Failed to write artifact to disk,ERROR
+Failed to write artifact to disk,ERROR
+Retrying connection to cache node 70,WARN
+Response time elevated: 1203ms on /classify,WARN
+Privilege escalation attempt blocked,SECURITY
+Failed to write artifact to disk,ERROR
+Retrying connection to cache node 121,WARN
+Unhandled exception in worker thread,ERROR
+Multiple failed SSH login attempts from 192.168.1.151,SECURITY
+User 19 logged in from 10.0.0.128,INFO
+Invalid API token presented for /classify,SECURITY
+Multiple failed SSH login attempts from 192.168.1.188,SECURITY
+Invalid API token presented for /classify,SECURITY
+Retrying connection to cache node 75,WARN
+Privilege escalation attempt blocked,SECURITY
+Failed to write artifact to disk,ERROR
+Response time elevated: 1403ms on /classify,WARN
+Database timeout after 2100ms on query,ERROR
+Privilege escalation attempt blocked,SECURITY
+Disk usage at 82% on /var/log,WARN
+Multiple failed SSH login attempts from 192.168.1.230,SECURITY
+Retrying connection to cache node 83,WARN
+Privilege escalation attempt blocked,SECURITY
+Failed to write artifact to disk,ERROR
+Unhandled exception in worker thread,ERROR
+Health check passed in 124ms,INFO
+Invalid API token presented for /classify,SECURITY
+Disk usage at 82% on /var/log,WARN
+Disk usage at 82% on /var/log,WARN
+Disk usage at 82% on /var/log,WARN
+User 2 logged in from 10.0.0.114,INFO
+Multiple failed SSH login attempts from 192.168.1.178,SECURITY
+Privilege escalation attempt blocked,SECURITY
+Scheduled job completed successfully,INFO
+Failed to write artifact to disk,ERROR
+Database timeout after 2198ms on query,ERROR
+Failed to write artifact to disk,ERROR
+Multiple failed SSH login attempts from 192.168.1.73,SECURITY
+Database timeout after 1198ms on query,ERROR
+Disk usage at 82% on /var/log,WARN
+Invalid API token presented for /classify,SECURITY
+Database timeout after 2239ms on query,ERROR
+Invalid API token presented for /classify,SECURITY
+Database timeout after 338ms on query,ERROR
+Unhandled exception in worker thread,ERROR
+Response time elevated: 2317ms on /classify,WARN
+Database timeout after 2418ms on query,ERROR
+Response time elevated: 2190ms on /classify,WARN
+Disk usage at 82% on /var/log,WARN
+Invalid API token presented for /classify,SECURITY
+Response time elevated: 661ms on /classify,WARN
+Privilege escalation attempt blocked,SECURITY
+Unhandled exception in worker thread,ERROR
+Scheduled job completed successfully,INFO
+User 27 logged in from 10.0.0.227,INFO
