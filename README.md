@@ -14,3 +14,7 @@ TF-IDF + Logistic Regression baseline (MLflow) with 0.70 confidence router and G
 ## Status & Limitations
 - Uses a baseline TF-IDF + Logistic Regression model with a 0.70 confidence router and Gemini/rule-based fallback.
 - /metrics counters and latency sums are in-memory and reset on restart.
+
+## Status & Limitations
+- Uses a baseline TF-IDF + Logistic Regression model with a 0.70 confidence router and Gemini/rule-based fallback.
+- /metrics counters and latency sums are in-memory and reset on restart.
